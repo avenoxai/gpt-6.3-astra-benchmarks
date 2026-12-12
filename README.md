@@ -2,6 +2,8 @@
 
 GPT-6.3 Astra videosunda gösterdiğim testlerin sonuçları: modelin yazdığı kodlar, hazır sahneler ve ayarlar. Hepsi 11 ve 12 Aralık 2026'da, Codex'te GPT-6.3 Astra ile yapıldı.
 
+Video: [GPT-6.3 Astra Baya İyi Olmuş](https://www.youtube.com/watch?v=wNthLgTE8xk)
+
 Kanal: YouTube [@avenoxai](https://www.youtube.com/@avenoxai)
 
 ## Nasıl okunur
