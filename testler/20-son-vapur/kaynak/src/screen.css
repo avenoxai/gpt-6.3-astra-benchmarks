@@ -1,0 +1,55 @@
+:root{--paper:#ffedcd;--gold:#edb775;--night:#0d1c28;color:var(--paper);font:clamp(14px,1.04vw,21px) 'Avenir Next',system-ui,sans-serif;font-variant-numeric:tabular-nums;text-rendering:optimizeLegibility}
+body{margin:0;overflow:hidden;user-select:none}
+[hidden]{display:none!important}
+*{box-sizing:border-box}
+canvas{display:block}
+#world{width:100vw;height:100vh;outline:0;touch-action:none}
+button,input{cursor:pointer;font:inherit}
+button{border:0;background:none;color:var(--paper);letter-spacing:.012em;padding:.65em 1.2em}
+button:hover{color:white}
+button:focus-visible,input:focus-visible{outline:2px solid var(--paper);outline-offset:3px}
+kbd{font:inherit;line-height:1;margin-left:.4em;font-size:.82em;opacity:.87}
+#panel{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse at 50% 35%,#0c192ca0,#06101de6);flex-direction:column;gap:clamp(18px,4vh,48px)}
+#panel.home{background:linear-gradient(transparent 57%,#090e1529 68%,#090d13c2 94%,#0a1018eb);justify-content:space-between;align-items:flex-end;flex-direction:row;padding:0 5.2vw 6.2vh;gap:2vw}
+.entry{display:flex;flex-direction:column;align-items:center;gap:1.3em}
+h1{width:min(42vw,620px);margin:0;filter:drop-shadow(0 .05em .16em #01091c60)}
+h1 svg{display:block;width:100%}
+small{font-family:Georgia,serif;letter-spacing:.54em;font-size:.9em;color:var(--gold);text-shadow:0 2px 6px #000}
+.home .entry{gap:.86em}
+.home h1{width:min(25vw,488px)}
+.home small{font-size:clamp(11px,.83vw,18px);letter-spacing:.46em}
+.doors{display:flex;align-items:center;gap:1.2em}
+.home .doors{flex-direction:row-reverse;gap:.7em}
+.doors button{padding:.82em 1.63em;font-weight:500;border-radius:2px;text-shadow:0 2px 5px #07111d96}
+.doors button:not(.lit):hover{background:#1421318a}
+.doors .lit{color:#1e2026;background:linear-gradient(109deg,#f5d596,#fdddb0 46%,#f6c58a);box-shadow:0 4px 19px #0003, inset 0 0 0 1px #ffedbb8c;text-shadow:none}
+.doors .lit:after{content:' ↵';white-space:pre;margin-left:.55em;opacity:.61;font-weight:bold}
+.doors .lit:hover{background:#ffe1ac;color:#0d1520}
+#report{max-width:min(725px,86vw);white-space:pre-line;text-align:center;line-height:2.1}
+#report:empty{display:none}
+#portcard{filter:drop-shadow(0 16px 20px #010a17a4);transform:rotate(-2deg);animation:ticket .58s cubic-bezier(.17,.87,.26,1) both}
+#portcard canvas{width:min(75vw,100vh,1000px);height:auto}
+@keyframes ticket{from{opacity:0;transform:rotate(4deg) translateY(32%) scale(.88)}}
+#panel.done .entry{display:none}
+#settings{display:flex;align-items:center;gap:.55em;position:absolute;right:2vw;top:2.4vh;font-size:.96em}
+.volume,#level,#full,#skip{display:flex;align-items:center;height:2.55em;background:#0c152a88;border-radius:8em;color:var(--paper)}
+.volume{padding:0 .87em;gap:.48em}
+#full{justify-content:center;width:2.55em;padding:0}
+#level:hover,#full:hover,#skip:hover,.volume:hover{background:#112436cf;color:white}
+#settings svg{width:1.33em;height:1.33em}
+input{appearance:none;accent-color:#f5cf96;background:#f6e5c066;max-width:8vw;width:6.7em;height:.19em;border-radius:1em}
+input::-webkit-slider-thumb{appearance:none;width:.78em;height:.78em;border-radius:50%;background:#f6cb92;box-shadow:0 0 0 1px #71390d32}
+#skip{position:absolute;right:2.5vw;bottom:4.5vh;font-size:.87em}
+#hud{position:absolute;inset:0;pointer-events:none;font-size:.93em;color:#ffebc8;text-shadow:0 1px 6px #060e26}
+#instruments{width:100%;height:100%}
+#tip{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+@media(max-aspect-ratio:1.24){
+ #panel.home{align-items:center;flex-direction:column;justify-content:flex-end;gap:4vh;padding-bottom:7vh}
+ .home h1,h1{width:min(78vw,460px)}
+ .home .doors{flex-direction:column;gap:.3em}
+ .home .doors button{width:100%;padding:.72em 1em}
+}
+@media(max-height:540px){#panel{gap:.7em}.entry{gap:.56em}#report{line-height:1.62}.doors button{padding:.59em .72em}h1{width:32vw}}
+
+#level{padding:0 .98em;letter-spacing:.018em;justify-content:center}
+@media(max-width:500px){#settings{font-size:12px;gap:.38em}#gain{max-width:20vw}}

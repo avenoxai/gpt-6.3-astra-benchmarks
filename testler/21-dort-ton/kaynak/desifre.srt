@@ -1,0 +1,108 @@
+1
+00:00:00,530 --> 00:00:01,700
+Bunu sen mi yaptın?
+
+2
+00:00:02,730 --> 00:00:04,070
+Bunu sen mi yaptın?
+
+3
+00:00:05,100 --> 00:00:06,350
+Bunu sen mi yaptın?
+
+4
+00:00:07,240 --> 00:00:08,100
+[Gülüş]
+
+5
+00:00:08,190 --> 00:00:09,380
+Bunu sen mi yaptın?
+
+6
+00:00:10,210 --> 00:00:11,260
+Görebileceğiniz üzere
+
+7
+00:00:11,410 --> 00:00:12,770
+cümle aynı olmasına rağmen
+
+8
+00:00:12,890 --> 00:00:13,840
+dört farklı ton var.
+
+9
+00:00:14,230 --> 00:00:15,330
+Bunu Whisper’a verdiğimde
+
+10
+00:00:15,500 --> 00:00:16,700
+dördünde de aynı şey yazıyor.
+
+11
+00:00:16,720 --> 00:00:18,120
+Şimdi Claude’un gözünden bakın.
+
+12
+00:00:18,370 --> 00:00:19,080
+Yazıyı okuyor.
+
+13
+00:00:19,300 --> 00:00:19,940
+Kızgın mıyım?
+
+14
+00:00:20,050 --> 00:00:20,650
+Gülüyor muyum?
+
+15
+00:00:20,800 --> 00:00:22,320
+Herhangi bir şekilde bilgi sahibi değil.
+
+16
+00:00:22,720 --> 00:00:24,510
+Aynı kaydı Gemini Neon’a dinletiyorum.
+
+17
+00:00:24,650 --> 00:00:25,560
+Dördünü de doğru biliyor.
+
+18
+00:00:25,800 --> 00:00:27,680
+Öfkeli, şaşkın, üzgün, neşeli.
+
+19
+00:00:28,040 --> 00:00:29,370
+Şimdi bir edit yaptığımızda
+
+20
+00:00:29,690 --> 00:00:31,820
+normalde Claude sadece metne sahipse
+
+21
+00:00:32,040 --> 00:00:33,010
+ona göre bir edit yapar.
+
+22
+00:00:33,150 --> 00:00:34,740
+Ancak duyguyu anlayabiliyorsa…
+
+23
+00:00:35,010 --> 00:00:35,900
+Sadece duygu da değil.
+
+24
+00:00:36,080 --> 00:00:37,540
+Örneğin biz herhangi bir şey yapıyoruz.
+
+25
+00:00:37,720 --> 00:00:39,070
+Orada ses efektleri var, değil mi?
+
+26
+00:00:39,230 --> 00:00:40,700
+Ses efektlerini anlayabiliyorsa
+
+27
+00:00:41,070 --> 00:00:42,510
+bu sefer ona göre edit yapar.
+

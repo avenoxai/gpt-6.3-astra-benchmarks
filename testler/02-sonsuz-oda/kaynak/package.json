@@ -1,0 +1,23 @@
+{
+  "name": "02-the-infinite-room",
+  "version": "1.0.0",
+  "description": "The Infinite Room. A recursive, interactive Three.js study and continuous camera flight.",
+  "scripts": {
+    "test": "node shoot.mjs test && OFFLINE=1 node shoot.mjs test",
+    "start": "node serve.mjs",
+    "build": "node build.mjs 384",
+    "preview": "node shoot.mjs preview",
+    "film": "LENS_SAMPLES=12 node shoot.mjs film",
+    "bundle": "node standalone.mjs",
+    "encode": "node encode.mjs && node verify.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "^1.66.0",
+    "three": "^0.187.0"
+  },
+  "type": "module",
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  },
+  "private": true
+}

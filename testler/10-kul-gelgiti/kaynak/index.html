@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="tr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Ashen Tide</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--gold:#ebbe81;--chalk:#efede5;--ink:#07151c}
+body{margin:0;height:100svh;background:#060d12;color:var(--chalk);font:15px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;overflow:hidden;user-select:none}
+canvas{position:fixed;inset:0;margin:auto;width:min(100vw,177.778svh);height:min(100svh,56.25vw);display:block;touch-action:none}
+header,footer{position:absolute;inset:0 0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 4vw 65px;background:linear-gradient(#041016ae,transparent);transition:opacity .33s;pointer-events:none}
+header>*:not(h1),footer>*{pointer-events:auto}
+h1{display:flex;align-items:center;gap:13px;margin:0;font:italic 400 clamp(21px,2.2vw,35px)/1.1 "Iowan Old Style",Baskerville,Georgia,serif;letter-spacing:-.6px;text-shadow:0 2px 9px #0007}
+h1 svg{width:38px;height:35px;color:var(--gold)}
+button{background:none;color:inherit;border:0;cursor:pointer;font:inherit;padding:8px;display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:32px;min-width:38px;min-height:38px}
+button:hover{color:var(--gold)}
+button:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+button svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.65;stroke-linejoin:round;stroke-linecap:round}
+nav{padding:3px;background:#08151db3;backdrop-filter:blur(18px);border:1px solid #bddeee44;border-radius:36px;display:flex}
+nav button{font-size:14px;padding:7px 17px;min-height:34px}
+nav button[aria-pressed=true]{background:var(--chalk);color:var(--ink)}
+footer{inset:auto 0 0;padding:80px 4vw max(26px,env(safe-area-inset-bottom));display:block;background:linear-gradient(transparent,#030d14df)}
+.row{display:flex;align-items:center;gap:14px}
+.hidden header,.hidden footer{opacity:0}
+.hidden header *, .hidden footer *{pointer-events:none}
+.hidden{cursor:none}
+#play{border:1px solid #ffffff8c;width:45px;height:45px}
+#clock{font-variant-numeric:tabular-nums;font-size:14px;white-space:nowrap}
+#duration{opacity:.62}
+#focus{margin-left:auto;display:flex;align-items:center;gap:4px}
+#focus button[aria-pressed=true]{color:var(--gold)}
+#cue{margin-left:8px;font:italic 22px/1 "Iowan Old Style",Baskerville,Georgia,serif}
+#help{font-size:13px;color:#d6e0e4}
+[hidden]{display:none!important}
+#track{position:relative;margin:12px 0 10px;height:25px}
+input{border:0;appearance:none;cursor:pointer;height:100%;width:100%;margin:0;display:block;background:linear-gradient(to right,var(--gold) var(--pos,0%),#ecf4ff4a 0) center/100% 3px no-repeat}
+input::-webkit-slider-thumb{appearance:none;width:13px;height:13px;border-radius:50%;background:var(--gold);box-shadow:0 1px 5px #1c0f06aa}
+input::-moz-range-thumb{border:0;width:13px;height:13px;border-radius:50%;background:var(--gold)}
+.mark{position:absolute;top:calc(50% - 4px);background:#edf5f8b8;height:8px;width:2px;pointer-events:none}
+#load{position:absolute;inset:45% 5% auto;text-align:center;letter-spacing:.05em}
+@media(max-width:710px){header{align-items:flex-start}nav button{font-size:13px;padding:6px 10px}h1 svg,#help,#duration,#cue{display:none}.row{gap:4px}#clock{font-size:12px}#focus{gap:0}#focus button{padding:6px;font-size:13px}#play{width:38px;height:38px}button{min-width:34px;padding:5px}h1{max-width:130px}}
+</style></head>
+<body>
+<div id="load">Kıyı hazırlanıyor…</div>
+<header><h1><svg viewBox="0 0 48 42" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M23 36C17 18 9 12 2 4c9 5 17 6 22 17C29 10 37 9 46 4 36 14 29 21 25 36M24 2v12M2 29q6-6 13 0m18 0q7-6 13 0M7 35q4-4 11 0m12 0q7-4 11 0"/></svg>The Ashen Tide</h1>
+<nav aria-label="Kamera"><button id="film" aria-pressed="true">Film</button><button id="free" aria-pressed="false">Serbest yörünge</button></nav></header>
+<footer>
+<div class="row"><div id="cue"></div><div id="help" hidden>Sürükleyerek döndür · Tekerlekle yaklaş · Sağ tuşla kaydır</div></div>
+<div id="track"><input id="time" type="range" min="0" max="2399" step="1" value="0" aria-label="Film karesi"></div>
+<div class="row">
+<button id="play" aria-label="Oynat"></button>
+<span id="clock">00:00.00</span><span id="duration">/ 00:40</span>
+<div id="focus"><button hidden>Gövde</button><button hidden>Baş</button><button hidden>Pençe</button></div>
+<button id="sound" aria-label="Sesi kapat"></button>
+<button id="full" aria-label="Tam ekran"><svg viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></button>
+</div>
+</footer>
+<audio id="audio" preload="none" src="coast.m4a"></audio>
+<script src="tide.js"></script>
+</body></html>

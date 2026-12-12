@@ -1,0 +1,10 @@
+{
+  "name": "dort-ton",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx --yes hyperframes@0.10.31 preview",
+    "check": "npx --yes hyperframes@0.10.31 check",
+    "render": "bash render.sh"
+  }
+}

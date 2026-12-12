@@ -1,0 +1,25 @@
+{
+  "name": "mechanical-dragon",
+  "version": "1.0.0",
+  "description": "Daybreak, an interactive clockwork dragon",
+  "main": "scene.js",
+  "scripts": {
+    "test": "node render.mjs test",
+    "start": "node server.mjs",
+    "preview": "node render.mjs preview",
+    "film": "node render.mjs film",
+    "encode": "node encode.mjs",
+    "bundle": "node bundle.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "playwright-core": "^1.56.1",
+    "three": "^0.180.0"
+  },
+  "type": "module",
+  "devDependencies": {
+    "esbuild": "^0.25.12"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "input": {
+    "name": "film.mp4",
+    "codec": "aac",
+    "rate": 48000,
+    "samples": 2304000,
+    "seconds": 48.0,
+    "start_s": 0.0,
+    "padding_samples": 0
+  },
+  "tail": {
+    "L": {
+      "last_sample_dbfs": -134.95,
+      "last_2ms_dbfs": -132.551,
+      "last_20ms_dbfs": -103.903,
+      "last_100ms_dbfs": -75.687,
+      "quiet_end_ms": 55.0,
+      "before_quiet_3ms_dbfs": -76.822,
+      "before_quiet_8ms_dbfs": -77.093
+    },
+    "R": {
+      "last_sample_dbfs": -131.589,
+      "last_2ms_dbfs": -134.39,
+      "last_20ms_dbfs": -112.627,
+      "last_100ms_dbfs": -76.879,
+      "quiet_end_ms": 54.0,
+      "before_quiet_3ms_dbfs": -78.194,
+      "before_quiet_8ms_dbfs": -80.403
+    }
+  },
+  "mono": {
+    "20": {
+      "start_s": 47.441,
+      "loss_db": -6.909,
+      "correlation": -0.6241,
+      "rms_dbfs": -35.865
+    },
+    "100": {
+      "start_s": 47.372,
+      "loss_db": -3.118,
+      "correlation": -0.02512,
+      "rms_dbfs": -34.67
+    }
+  },
+  "reference": {
+    "gain_db": 3.496,
+    "L": {
+      "min_5ms_level_change_db": -1.319,
+      "min_5ms_start_s": 21.428,
+      "min_10ms_correlation": 0.962945,
+      "active_10ms_windows": 46973,
+      "gain_db": 3.496
+    },
+    "R": {
+      "min_5ms_level_change_db": -0.98,
+      "min_5ms_start_s": 21.42,
+      "min_10ms_correlation": 0.963883,
+      "active_10ms_windows": 46846,
+      "gain_db": 3.496
+    }
+  },
+  "clicks": {
+    "L": {
+      "sharp_attacks": 0,
+      "isolated": 0
+    },
+    "R": {
+      "sharp_attacks": 0,
+      "isolated": 0
+    }
+  },
+  "review_count": 0,
+  "review": [],
+  "reference_input": {
+    "name": "mix.wav",
+    "codec": "pcm_f32le",
+    "rate": 48000,
+    "samples": 2304000,
+    "seconds": 48.0,
+    "start_s": 0.0,
+    "padding_samples": 0
+  }
+}

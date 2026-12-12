@@ -1,0 +1,68 @@
+{
+  "input": {
+    "name": "score-full.wav",
+    "codec": "pcm_f32le",
+    "rate": 48000,
+    "samples": 10470400,
+    "seconds": 218.13333333,
+    "start_s": 0.0,
+    "padding_samples": 0
+  },
+  "tail": {
+    "L": {
+      "last_sample_dbfs": -25.219,
+      "last_2ms_dbfs": -27.155,
+      "last_20ms_dbfs": -30.981,
+      "last_100ms_dbfs": -30.251,
+      "quiet_end_ms": 0.0,
+      "before_quiet_3ms_dbfs": -29.042,
+      "before_quiet_8ms_dbfs": -29.57
+    },
+    "R": {
+      "last_sample_dbfs": -23.901,
+      "last_2ms_dbfs": -26.502,
+      "last_20ms_dbfs": -29.705,
+      "last_100ms_dbfs": -28.755,
+      "quiet_end_ms": 0.0,
+      "before_quiet_3ms_dbfs": -28.802,
+      "before_quiet_8ms_dbfs": -28.514
+    }
+  },
+  "mono": {
+    "20": {
+      "start_s": 213.438,
+      "loss_db": -6.97,
+      "correlation": -0.60001,
+      "rms_dbfs": -32.941
+    },
+    "100": {
+      "start_s": 213.816,
+      "loss_db": -2.627,
+      "correlation": 0.16067,
+      "rms_dbfs": -36.775
+    }
+  },
+  "clicks": {
+    "L": {
+      "sharp_attacks": 1,
+      "isolated": 0
+    },
+    "R": {
+      "sharp_attacks": 1,
+      "isolated": 0
+    }
+  },
+  "review_count": 2,
+  "review": [
+    {
+      "kind": "live_endpoint",
+      "channel": "L",
+      "at_s": 218.1333333
+    },
+    {
+      "kind": "live_endpoint",
+      "channel": "R",
+      "at_s": 218.1333333
+    }
+  ]
+}

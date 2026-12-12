@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DEPO  /  B-07</title>
+<style>
+:root{color-scheme:dark;--signal:#ffc046;--dim:#adbbc3;--panel:linear-gradient(135deg,#10191df5,#142025d6)}
+*{box-sizing:border-box}
+body{margin:0;background:#101519;color:#fafbf6;overflow:hidden;font-family:-apple-system,BlinkMacSystemFont,Arial,sans-serif;user-select:none;font-variant-numeric:tabular-nums}
+#canvas{width:100vw;height:100vh;display:block;cursor:grab}
+#canvas:active{cursor:grabbing}
+#hud{position:fixed;inset:0;pointer-events:none;padding:26px;display:flex;flex-direction:column;justify-content:space-between;gap:12px}
+[hidden]{display:none!important}
+.top,.bottom{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.bottom{align-items:flex-end}
+.overlay{background:var(--panel);border:1px solid #e3ecec26;border-radius:8px;box-shadow:0 5px 18px #10141432;overflow:hidden}
+#task{display:flex;align-items:center;gap:18px;padding:16px 19px 16px 16px;min-width:353px}
+#bay{display:grid;place-items:center;background:var(--signal);border-radius:4px;color:#1b2121;font-weight:800;font-size:24px;letter-spacing:-.9px;width:84px;height:64px}
+small{display:block;color:var(--dim);font:600 10px/1.2 -apple-system,Arial;letter-spacing:1.55px;text-transform:uppercase}
+strong{display:block;font-weight:620;font-size:18px;line-height:1.34;margin:4px 0}
+#info{font-size:13px;color:#d3dadd;line-height:1.32}
+#metrics{display:flex;gap:19px;padding:14px 19px;align-items:center}
+#metrics div+div{border-left:1px solid #eeeeee25;padding-left:18px}
+#metrics b{font-size:21px;line-height:1.6;letter-spacing:-.65px}
+#metrics span{color:#b8c9cd;font-size:12px}
+#speed{color:var(--signal)}
+#map{width:166px;height:204px;display:block}
+#nav{padding:10px}
+#nav header{display:flex;align-items:center;justify-content:space-between;padding:4px 3px 8px}
+#nav header small:nth-child(2){color:var(--signal)}
+#help{width:270px;padding:15px 17px}
+#help small{margin:0 0 10px}
+.row{font-size:13px;line-height:1;display:flex;justify-content:space-between;align-items:center;color:#e5ecee;min-height:25px}
+kbd{font:600 11px ui-monospace,monospace;display:inline-block;min-width:20px;padding:2px 5px;text-align:center;background:#e8eff013;border:1px solid #cddddd55;border-bottom-width:2px;border-radius:4px;color:white}
+hr{border:0;border-top:1px solid #cddddd2a;margin:9px 0}
+#guide{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);padding:13px 17px;text-align:center;white-space:nowrap}
+#guide b{font-size:14px;letter-spacing:.3px;display:block;color:var(--signal);margin-bottom:5px}
+#guide span{font:12px ui-monospace,monospace;color:#ebf1f4}
+#boot{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);font:500 13px ui-monospace,monospace;color:#eef3f7}
+#boot b{color:var(--signal);margin-right:9px}
+@media(max-width:1020px),(max-height:670px){#hud{padding:14px}#task{padding:12px}#help{width:222px;padding:10px}#metrics{gap:10px;padding:10px}#metrics b{font-size:17px}.row{font-size:12px;min-height:22px}#guide{bottom:15px}#map{width:125px;height:158px}}
+@media(max-width:815px){#hud{zoom:.8}}
+</style>
+</head>
+<body>
+<canvas id="canvas"></canvas>
+<div id="boot"><b>B-07</b> Depo hazırlanıyor…</div>
+<div id="hud" hidden>
+  <div class="top">
+    <div class="overlay" id="task"><div id="bay">B-07</div><div><small id="stage"></small><strong id="goal"></strong><div id="info"></div></div></div>
+    <div class="overlay" id="metrics">
+      <div><small id="gear">HIZ</small><b id="speed">0.0</b> <span>km/sa</span></div>
+      <div><small>ÇATAL</small><b id="height">0.06</b> <span>m</span></div>
+      <div><small>EĞİM</small><b id="tilt">0°</b></div>
+    </div>
+  </div>
+  <div class="bottom">
+    <div class="overlay" id="nav"><header><small>SAHA 04</small><small id="camera"></small></header><canvas id="map" width="332" height="408"></canvas></div>
+    <div id="guide" class="overlay"><b id="feedback"></b><span id="align"></span></div>
+    <div class="overlay" id="help">
+     <small>KUMANDA &nbsp; / &nbsp; H &nbsp; GİZLE</small>
+     <div class="row">İleri · Geri &nbsp; / &nbsp; Yön <span><kbd>W</kbd> <kbd>S</kbd> &nbsp; <kbd>A</kbd> <kbd>D</kbd></span></div>
+     <div class="row">Hassas sürüş · Fren<span><kbd>Shift</kbd> <kbd>Space</kbd></span></div>
+     <div class="row">Kaldır · İndir<span><kbd>E</kbd> <kbd>Q</kbd></span></div>
+     <div class="row">Geri eğ · Öne eğ · Düzle<span><kbd>T</kbd> <kbd>Y</kbd> <kbd>X</kbd></span></div>
+     <div class="row">Yükseklik ayarı<span><kbd>F</kbd></span></div>
+     <hr>
+     <div class="row">Kabin · Dış kamera<span><kbd>C</kbd></span></div>
+     <div class="row">Çatal · Üst kamera<span><kbd>V</kbd> <kbd>O</kbd></span></div>
+     <div class="row">Bakış<span>Fareyle sürükle</span></div>
+     <div class="row">Örnek sürüş · Ses<span><kbd>P</kbd> <kbd>M</kbd></span></div>
+     <div class="row">Başa dön<span><kbd>R</kbd></span></div>
+    </div>
+  </div>
+</div>
+<script src="lib/assets.js"></script><script src="lib/depo.js"></script></body></html>

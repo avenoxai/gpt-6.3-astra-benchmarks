@@ -1,0 +1,22 @@
+// Original condensed display capitals. The same drawing is used on the title card.
+const glyph:Record<string,string>={
+ S:'M71 5L74 30L70 30Q62 6 39 6C19 6 12 24 26 34Q32 39 52 46C89 60 79 104 40 104Q23 104 13 98L7 103L5 71L9 71Q19 99 41 98C59 98 71 81 51 69Q44 65 28 59C-7 46 0 0 38 0Q55 0 65 7Z',
+ O:'M47 0C104 0 104 104 47 104C-10 104 -10 0 47 0ZM47 5C17 5 17 99 47 99C77 99 77 5 47 5Z',
+ N:'M0 2H32L82 68V13Q82 8 71 7V2H101V7Q89 8 89 13V104H83L19 21V91Q19 96 31 97V102H0V97Q12 96 12 91V14Q10 8 0 7Z',
+ V:'M0 2H43V7Q31 8 33 13L55 74L76 13Q78 7 65 7V2H95V7Q85 7 82 14L49 104H43L10 14Q7 7 0 7Z',
+ A:'M0 102V97Q9 97 12 90L45 0H52L86 90Q88 97 97 97V102H53V97Q65 97 63 91L56 72H25L18 91Q16 97 29 97V102ZM27 66H54L40 28Z',
+ P:'M1 2H46C93 2 93 59 47 59H34V91Q34 96 48 97V102H1V97Q13 96 13 91V13Q13 8 1 7ZM34 8V53H42C63 53 63 8 42 8Z',
+ U:'M1 2H46V7Q34 8 34 13V70C34 104 80 105 80 69V13Q80 8 68 7V2H99V7Q87 8 87 13V68C87 116 13 116 13 71V13Q13 8 1 7Z',
+ R:'M1 2H48C91 2 95 47 53 53C80 55 73 97 99 97V101Q68 110 60 88C56 77 54 57 43 57H34V91Q34 96 46 97V102H1V97Q13 96 13 91V13Q13 8 1 7ZM34 8V51H43C64 51 64 8 43 8Z'
+}
+const offset=[0,92,199,345,423,531,630,745]
+export function insignia(ink='#ffe7af',foil='#daa260'){
+ const side=(flip:number)=>`<g transform="translate(424 20) scale(${flip} 1)" fill="${foil}">
+ <path d="M18 1 Q44 -25 68 -1 L86 -11 L82 0 L86 11 L68 3 Q44 24 18 1 M28 -3a2.5 2.5 0 1 0 .1 0 M40 -10 Q35 0 40 9 Q31 0 40 -10" fill-rule="evenodd"/>
+ <path d="M98 1 L110 -2 L393 .5 L110 3 Z M91 1l3 -3 3 3 -3 3Z"/>
+ </g>`
+ return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 848 163" role="img" aria-label="Son Vapur" fill="${ink}">
+ ${side(1)}${side(-1)}<path fill="${foil}" d="M424 3C424 12 427 18 435 20Q425 22 424 37Q423 23 413 20 Q423 17 424 3Z"/>
+ ${Array.from('SONVAPUR').map((c,i)=>`<path transform="translate(${offset[i]} 53)" fill-rule="evenodd" d="${glyph[c]}"/>`).join('')}
+ </svg>`
+}

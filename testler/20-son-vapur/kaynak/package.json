@@ -1,0 +1,23 @@
+{
+  "name": "son-vapur",
+  "version": "1.0.0",
+  "description": "Son Vapur | Bulut İskelesi. Three.js ile tek kişilik bir gece seferi.",
+  "scripts": {
+    "test": "node --import tsx --test tools/voyage.test.mts tools/trace/stats.test.mjs",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "license": "UNLICENSED",
+  "type": "module",
+  "dependencies": {
+    "@types/three": "^0.187.0",
+    "playwright-core": "^1.66.0",
+    "three": "^0.187.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "ws": "^8.23.2"
+  },
+  "private": true
+}

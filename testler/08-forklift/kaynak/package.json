@@ -1,0 +1,16 @@
+{
+  "name": "depo-b07",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node film/build.mjs --assets",
+    "test": "node film/test.mjs"
+  },
+  "dependencies": {
+    "three": "0.180.0",
+    "esbuild": "0.28.2",
+    "puppeteer-core": "24.35.0",
+    "ws": "8.23.2"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "piramidin-kalbi",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node test.cjs",
+    "film": "node film.cjs"
+  },
+  "keywords": [],
+  "author": "",
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.66.0",
+    "three": "^0.180.0",
+    "ws": "^8.23.2"
+  },
+  "private": true
+}

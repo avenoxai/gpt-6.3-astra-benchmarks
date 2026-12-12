@@ -1,0 +1,13 @@
+PİRAMİDİN KALBİ
+
+Piramidin-Kalbi.html dosyasını Google Chrome’da aç. İnternet veya kurulum gerekmez. Tam ekran için Mac’te Control + Command + F kullanabilirsin.
+
+Oyun açılınca kaydedilmiş koşu başlar. Sesi açmak için görüntüye bir kez tıkla. P tuşu sesli tekrarı en baştan oynatır. Oynamaya başlamak için W’ye basılı tut.
+
+W A S D veya yön tuşlarıyla hareket et. Boşluk ile zıpla. R anında yeniden başlatır. Düşersen oyun kendiliğinden başa döner. M sesi açar ya da kapatır.
+
+Geçiş ipucu
+
+İlk salonda düz koşup güneş diskini al. Altın kenarlara yaklaşınca zıpla. Duvar dönerken merkezde kal. Kanatlı taşın üstüne indiğinde W’yi bırak. Kum seni son kata kaldırırken bir sonraki çıkıntıya hizalan. Son kapıda ortayı tut. Dışarıda A ve D ile kayış yönünü değiştirebilirsin.
+
+Film ve oyun aynı Three.js sahnesini ve saniyede 120 adımla çalışan aynı fizik simülasyonunu kullanır. Tekrar dosyası yalnızca tuş değişikliklerini içerir. Bütün modeller, dokular ve sesler bu proje için kodla üretildi. Three.js’in MIT lisansı HTML dosyasının içinde bulunuyor.

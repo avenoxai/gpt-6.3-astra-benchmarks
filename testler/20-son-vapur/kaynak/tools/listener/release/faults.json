@@ -1,0 +1,111 @@
+{
+  "case": "temporary copy of R5 score.wav",
+  "changes": [
+    "5.000..5.012 left muted",
+    "8.000..8.100 right polarity reversed",
+    "right sample 948001 raised by 0.02",
+    "19.800..20.000 both channels muted"
+  ],
+  "sonar": {
+    "status": 0,
+    "failures": [],
+    "global_correlation": 0.760378,
+    "possible_clicks": {
+      "count": 1,
+      "items": [
+        {
+          "at_s": 8.0,
+          "sample": 384000,
+          "channel": "R",
+          "step_dbfs": -26.984,
+          "over_local_db": 20.091
+        }
+      ]
+    },
+    "edges": {
+      "start": {
+        "boundary_dbfs": null,
+        "hard_edge": false,
+        "rms_20ms_dbfs": -48.727,
+        "rms_100ms_dbfs": -35.599
+      },
+      "end": {
+        "boundary_dbfs": null,
+        "hard_edge": false,
+        "rms_20ms_dbfs": null,
+        "rms_100ms_dbfs": null
+      }
+    },
+    "digital_zero": {
+      "count": 1,
+      "items": [
+        {
+          "start_s": 19.8,
+          "end_s": 20.0,
+          "duration_s": 0.2
+        }
+      ]
+    }
+  },
+  "continuous": {
+    "status": 1,
+    "review_count": 9,
+    "review": [
+      {
+        "kind": "abrupt_terminal_mute",
+        "channel": "L",
+        "at_s": 19.8
+      },
+      {
+        "kind": "abrupt_terminal_mute",
+        "channel": "R",
+        "at_s": 19.8
+      },
+      {
+        "kind": "mono_cancellation",
+        "channel": "LR",
+        "start_s": 8.04,
+        "end_s": 8.08
+      },
+      {
+        "kind": "source_loss",
+        "channel": "L",
+        "start_s": 4.999,
+        "end_s": 5.012
+      },
+      {
+        "kind": "source_loss",
+        "channel": "L",
+        "start_s": 19.8,
+        "end_s": 19.989
+      },
+      {
+        "kind": "source_loss",
+        "channel": "R",
+        "start_s": 19.8,
+        "end_s": 19.989
+      },
+      {
+        "kind": "inverted_polarity",
+        "channel": "R",
+        "start_s": 7.999,
+        "end_s": 8.104
+      },
+      {
+        "kind": "waveform_mismatch",
+        "channel": "R",
+        "start_s": 7.993,
+        "end_s": 8.008
+      },
+      {
+        "kind": "isolated_impulse",
+        "channel": "R",
+        "sample": 948001,
+        "at_s": 19.75002083,
+        "deviation_dbfs": -33.949,
+        "contrast_db": 48.282,
+        "concentration": 0.66601
+      }
+    ]
+  }
+}

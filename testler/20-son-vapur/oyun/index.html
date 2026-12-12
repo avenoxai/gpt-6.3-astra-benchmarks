@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+ <meta charset="UTF-8">
+ <title>Son Vapur | Bulut İskelesi</title>
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <meta name="theme-color" content="#071420">
+ <link rel="icon" href="data:,">
+  <script type="module" crossorigin src="/assets/index-CIhNaVDP.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-7NzllQYG.css">
+</head>
+<body style="margin:0;background:#071420;color:#feeac1">
+<canvas id="world" tabindex="0" aria-label="Son Vapur, Sefa 74 kaptan köşkü ve takip kamerası"></canvas>
+<div id="wait" style="position:absolute;inset:0;display:grid;place-items:center;background:#071420;color:#ddb780;font:14px Georgia,serif;letter-spacing:.2em">İskele hazırlanıyor</div>
+<section id="hud" hidden>
+ <canvas id="instruments" aria-hidden="true"></canvas>
+ <div id="tip" role="status"></div>
+</section>
+<button id="skip" hidden>Atla <kbd>↵</kbd></button>
+<div id="panel" hidden>
+ <section class="entry">
+  <h1 id="mark"></h1>
+  <small id="caption">BULUT İSKELESİ</small>
+ </section>
+ <section id="portcard" hidden></section>
+ <div id="report" role="status"></div>
+ <div class="doors">
+  <button id="start" class="lit">Sefere başla</button>
+  <button id="fast">Dümene geç</button>
+  <button id="again" hidden>Baştan başla</button>
+ </div>
+</div>
+<div id="settings" hidden>
+ <button id="level">Sinematik</button>
+ <label class="volume" for="gain">
+  <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 11H8L14 6V22L8 17H4Z M18 10Q22 14 18 18 M21 7Q28 14 21 21"/></svg>
+  <input id="gain" type="range" aria-label="Ses" min="0" max="100" value="65">
+ </label>
+ <button id="full" aria-label="Tam ekran" title="Tam ekran"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 12V5H12 M16 5H23V12 M23 16V23H16 M12 23H5V16"/></svg></button>
+</div>
+</body></html>

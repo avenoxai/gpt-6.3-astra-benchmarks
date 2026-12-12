@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1080,height=1920">
+<title>Dört Ton</title>
+<link rel="stylesheet" href="assets/ortak/fonts.css">
+<link rel="stylesheet" href="assets/avx/tokens.css">
+<link rel="stylesheet" href="assets/ortak/dikey.css">
+<link rel="stylesheet" href="assets/sahneler/sx.css">
+<link rel="stylesheet" href="assets/sahneler/kelime-vurusu/sahne.css">
+<link rel="stylesheet" href="assets/sahneler/kurgu-seridi/sahne.css">
+<link rel="stylesheet" href="assets/sahneler/iris-gecis/sahne.css">
+<link rel="stylesheet" href="compositions/film.css">
+<script src="assets/ortak/gsap/gsap.min.js"></script>
+<script src="assets/ortak/gsap/CustomEase.min.js"></script>
+<script src="assets/ortak/gsap/CustomWiggle.min.js"></script>
+<script src="assets/ortak/gsap/DrawSVGPlugin.min.js"></script>
+<script src="assets/ortak/gsap/MotionPathPlugin.min.js"></script>
+<script src="assets/ortak/gsap/SplitText.min.js"></script>
+<script src="assets/ortak/gsap/Flip.min.js"></script>
+<script src="assets/ortak/gsap/MorphSVGPlugin.min.js"></script>
+<script src="assets/avx/avx.js"></script>
+<script src="assets/ortak/dikey.js"></script>
+<script src="assets/kelimeler.js"></script>
+<script src="assets/genlik.js"></script>
+<script src="assets/sahneler/sx.js"></script>
+<script src="assets/sahneler/kelime-vurusu/sahne.js"></script>
+<script src="assets/sahneler/kurgu-seridi/sahne.js"></script>
+<script src="assets/sahneler/iris-gecis/sahne.js"></script>
+</head>
+<body>
+<main id="main" class="dk-stage dk-kraft" data-composition-id="main" data-start="0" data-duration="45.18333333" data-width="1080" data-height="1920" data-fps="60" data-avx-grain="off">
+<audio id="orijinal" class="clip" data-track-index="0" data-start="0" data-duration="45.184" src="assets/kayit.m4a" preload="auto"></audio>
+<div hidden><img class="avx-logo" id="claude" src="assets/logo/claude.svg" alt=""><img class="avx-logo" id="gemini" src="assets/logo/gemini.png" alt=""></div>
+<div class="dk-layer dk-l-scene">
+<div id="oyuncular" class="clip" data-track-kind="graphics" data-track-index="1" data-start="0" data-duration="14.38">
+  <canvas data-layout-allow-overflow id="perde" width="1080" height="1920"></canvas>
+  <div id="vurgu" data-layout-allow-overlap></div>
+</div>
+<canvas data-layout-allow-overflow id="baski" class="clip" width="1080" height="1920" data-track-kind="graphics" data-track-index="2" data-start="13.95" data-duration="9.14"></canvas>
+<div id="plak" class="clip" data-track-kind="graphics" data-track-index="1" data-start="22.55" data-duration="5.5">
+  <div id="iris"></div><canvas data-layout-allow-overflow id="ses" width="1080" height="1920"></canvas>
+</div>
+<div id="masa" class="clip" data-track-kind="graphics" data-track-index="2" data-start="28.03333333" data-duration="8.25">
+  <canvas data-layout-allow-overflow id="zemin" width="1080" height="1920"></canvas>
+  <div id="kesim"><div id="kurgu"></div></div>
+  <canvas data-layout-allow-overflow id="monitor" width="1250" height="704"></canvas>
+</div>
+<div id="film" class="clip" data-track-kind="graphics" data-track-index="1" data-start="36.06666667" data-duration="9.11666666">
+  <canvas data-layout-allow-overflow id="final" width="1080" height="1920"></canvas>
+  <div id="son"><div id="satir1">KURGUYU</div><div id="satir2">SES YÖNETİR</div>
+  <svg viewBox="0 0 800 48" width="800" height="48"><path id="cizgi" fill="none" stroke="#ff5036" stroke-width="16" stroke-linecap="round" d="M36 37 Q300 1 733 25 L567 36"/></svg></div>
+</div>
+</div>
+<div id="cover"></div></main>
+<script src="compositions/kalem.js"></script>
+<script src="compositions/oyuncular.js"></script>
+<script src="compositions/mikrofon.js"></script>
+<script src="compositions/baski.js"></script>
+<script src="compositions/kurgu.js"></script>
+<script src="compositions/final.js"></script>
+<script src="compositions/zaman.js"></script>
+<script>
+window.__timelines = window.__timelines || {};
+AVX.ready((tl,D) => {
+  Film.build(tl,D);
+  window.__timelines['main'] = tl;
+});
+</script>
+</body></html>

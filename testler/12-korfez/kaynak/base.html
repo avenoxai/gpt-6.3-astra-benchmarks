@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'none'; connect-src 'none'">
+<title>Körfez • Yağmurda Gece</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;background:#071022;color:#f4fbff;overflow:hidden;user-select:none;font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;font-variant-numeric:tabular-nums}
+#view,#hud{position:fixed;inset:0;width:100%;height:100%;touch-action:none}
+#hud{pointer-events:none;--p:clamp(18px,3vw,55px);text-shadow:0 2px 6px #02060dbb,0 0 25px #02091499;background:linear-gradient(#02071754,transparent 20%,transparent 77%,#02071268);opacity:0}
+#brand,#lap,#nav,#dial{position:absolute}
+#brand{top:var(--p);left:var(--p)}
+.row{display:flex;align-items:center;gap:10px}
+#title{font-size:clamp(17px,1.6vw,30px);font-weight:920;font-style:italic;letter-spacing:.095em}
+#mark{display:flex;gap:3px;transform:skewX(-27deg);margin:0 4px}
+#mark i{height:1.14em;width:.37em;background:#ff543b}#mark i:first-child{opacity:.42}#mark i:nth-child(2){opacity:.72}
+.small{font-size:clamp(10px,.78vw,16px);letter-spacing:.18em;font-weight:650}
+#zone{margin-top:8px;color:#cee4f4}
+#lap{text-align:right;top:var(--p);right:var(--p)}
+#timer{font-size:clamp(23px,2.1vw,40px);letter-spacing:.03em;font-style:italic;font-weight:660;margin:4px 0}
+#best{font-size:12px;letter-spacing:.09em;color:#c2d0dd}
+#nav{left:var(--p);bottom:var(--p);filter:drop-shadow(0 2px 5px #0009)}
+#nav canvas{width:clamp(118px,11vw,216px);display:block;margin-bottom:10px}
+#dial{bottom:var(--p);right:var(--p);text-align:right;transform:skew(-9deg);transform-origin:center bottom}
+#speed{letter-spacing:-.06em;font-size:clamp(48px,5.6vw,120px);font-weight:760;line-height:.95}
+#gear{color:#ff6743;font-size:clamp(21px,2vw,38px);font-weight:750;text-align:center}
+#rev{height:6px;background:#e7faff44;margin-top:9px;mask:repeating-linear-gradient(to right,black 0 4%,transparent 4% 5%)}
+#rev b{display:block;background:#f5fbff;height:100%;width:10%}
+#keys{position:absolute;left:50%;transform:translateX(-50%);bottom:var(--p);display:flex;align-items:center;gap:15px;white-space:nowrap;transition:opacity 1s;font-size:12px;font-weight:540;color:#e2eeff}
+kbd{display:inline-block;border-radius:4px;padding:3px 6px;font:600 11px inherit;font-family:inherit;border:1px solid #b4cadd80;margin-right:5px;background:#040c19a6;color:white}
+#toast{position:absolute;top:15%;left:50%;transform:translate(-50%,-8px);transition:.24s;opacity:0;font-size:clamp(16px,1.45vw,30px);font-weight:670;letter-spacing:.035em;text-align:center;white-space:nowrap}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+#toast b{color:#6effec}#edge{position:absolute;inset:0;box-shadow:inset 0 0 10vw #ff4211;opacity:0}
+#pause{display:none;position:absolute;inset:0;background:#0208187a;place-content:center;text-align:center;font-style:italic;font-size:32px;font-weight:800}
+#pause span{margin-top:15px;font-style:normal}
+#wait{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);letter-spacing:.18em;text-align:center}
+@media(max-width:850px),(max-height:490px){#keys{gap:7px;font-size:10px}#keys span:last-child,#keys span:first-child{display:none}#nav canvas{width:100px}#hud{--p:16px}}
+@media(max-width:540px){#keys{bottom:145px}#nav canvas{width:90px}}
+</style>
+</head>
+<body>
+<canvas id="view"></canvas>
+<div id="wait">KÖRFEZ</div>
+<div id="hud">
+<div id="edge"></div>
+<div id="brand"><div class="row" id="title"><div id="mark"><i></i><i></i><i></i></div>KÖRFEZ</div><div class="small" id="zone">01 &nbsp; RIHTIM</div></div>
+<div id="lap"><div class="small" id="lapnum">TUR 01</div><div id="timer">00:00.00</div><div id="best">HEDEF &nbsp; 01:30.00</div></div>
+<div id="nav"><canvas width="380" height="250" id="map"></canvas><div id="dist" class="small"></div></div>
+<div id="dial"><div class="row" style="justify-content:flex-end;align-items:flex-end"><span id="speed">000</span><div><div id="gear">N</div><span class="small">KM/H</span></div></div><div id="rev"><b id="bar"></b></div></div>
+<div id="keys"><span><kbd>W A S D</kbd>Sür</span><span><kbd>C</kbd>Kamera</span><span><kbd>R</kbd>Yeniden</span><span><kbd>M</kbd>Ses</span><span><kbd>P</kbd>Duraklat</span></div>
+<div id="toast"></div>
+<div id="pause">DURAKLATILDI<span class="small">DEVAM ETMEK İÇİN P</span></div>
+</div>
+<script>/*GAME*/</script>
+</body>
+</html>

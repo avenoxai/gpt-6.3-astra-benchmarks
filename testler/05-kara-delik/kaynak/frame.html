@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#06080d">
+<title>Sınır · Kara delik</title>
+<style>
+:root{font:14px -apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;color-scheme:dark;--star:#fff4e1;--hot:#ffbc78;--cool:#a6b8c9;--ash:#ae6860;background:#06080d;color:var(--star)}
+body{margin:0;user-select:none;overflow:hidden}canvas{position:fixed;inset:0;display:block;width:100%;height:100%;touch-action:none;cursor:grab}
+canvas:active{cursor:grabbing}
+#load{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;font-size:15px;background:#06080d;letter-spacing:.015em}
+.ready #load,.film #load,.film nav{display:none}
+nav{position:absolute;bottom:0;left:0;right:0;padding:max(60px,8vh) max(4vw,20px) max(26px,env(safe-area-inset-bottom));background:linear-gradient(transparent,rgba(3,5,9,.83) 62%,rgba(3,5,9,.96));transition:opacity .45s ease;pointer-events:none}
+nav>*{pointer-events:auto}
+body:not(.ready) nav,.quiet nav{opacity:0}
+.quiet nav>*{pointer-events:none}
+.quiet canvas{cursor:none}
+.quiet canvas:active{cursor:grabbing}
+#bar,.cluster,.instrument,button,.read{display:flex;align-items:center}
+#bar{justify-content:space-between;gap:14px;margin-top:2px}
+.cluster{gap:clamp(5px,1.1vw,21px)}
+button,input{font:inherit;cursor:pointer;accent-color:var(--hot)}
+button{justify-content:center;gap:10px;min-width:38px;height:40px;padding:0 5px;background:transparent;border:0;color:var(--star);transition:color .2s;border-radius:8px}
+button:hover,button:focus-visible{color:var(--hot)}
+:focus-visible{outline:2px solid var(--hot);outline-offset:2px}
+svg{display:block;width:22px;height:22px;stroke:currentColor;stroke-width:1.55;fill:none;stroke-linecap:round;stroke-linejoin:round;flex:none}
+#play{color:var(--star);padding:0 4px 0 0;font-size:15px;font-weight:550}
+#play svg{width:36px;height:36px;stroke:none}
+#play svg circle{fill:currentColor}#play:hover{color:var(--hot)}
+.read,output{font-size:13px;font-variant-numeric:tabular-nums;font-weight:510;letter-spacing:.012em}
+#total{color:var(--cool);margin-left:8px}
+input[type=range]{display:block;appearance:none;-webkit-appearance:none;width:100%;height:30px;margin:0;background:transparent;--progress:0%;border-radius:5px}
+input[type=range]::-webkit-slider-runnable-track{border-radius:3px;height:3px;background:linear-gradient(to right,var(--hot) var(--progress),#ffffff50 var(--progress))}
+input[type=range]::-moz-range-track{border-radius:3px;height:3px;background:linear-gradient(to right,var(--hot) var(--progress),#ffffff50 var(--progress))}
+input[type=range]::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;height:11px;width:11px;border-radius:100%;background:var(--star);margin-top:-4px;box-shadow:0 0 8px #0008}
+input[type=range]::-moz-range-thumb{height:11px;width:11px;border-radius:100%;background:var(--star);border:0}
+#time::-webkit-slider-thumb{width:13px;height:13px;margin-top:-5px}
+.instrument{display:grid;grid-template-columns:auto 1fr auto;column-gap:6px;grid-template-rows:18px 18px;align-items:center;color:var(--star);width:clamp(112px,12vw,180px);font-weight:500;font-size:13px}
+.instrument svg{width:18px;height:18px;color:var(--hot)}
+.instrument output{justify-self:end;color:#e8edf1;font-size:12px}
+.instrument input{grid-column:1/-1;height:18px}
+.instrument input::-webkit-slider-runnable-track{height:2px}
+.instrument input::-webkit-slider-thumb{height:9px;width:9px;margin-top:-3.5px}
+body:not(.playing) #pauseIcon,.playing #startIcon,body:not(.fresh) #launch,.muted #waves,body:not(.muted) #cross{display:none}
+@media(max-width:780px){#launch{display:none}.instrument{width:100px}.cluster{gap:8px}nav{padding-inline:19px}#bar{gap:4px}}
+@media(max-width:580px){#bar{flex-wrap:wrap;gap:10px}#bar .cluster{width:100%;gap:10px}.instrument{flex:1}#full{margin-left:auto}#bar .cluster:last-of-type{gap:23px}#play{order:0}#launch{display:inline;font-size:13px}#sound{margin-left:auto}.read{order:-1;margin-right:auto}#total{display:none}nav{padding-bottom:max(18px,env(safe-area-inset-bottom))}}
+@media(max-height:500px){nav{padding-bottom:9px;padding-top:32px}#time{height:20px}}
+@media(prefers-reduced-motion:reduce){nav,button{transition:none}}
+</style>
+</head>
+<body class="fresh">
+<canvas aria-label="Kara deliğin çevresinde hareket etmek için sürükle, yakınlaşmak için kaydır."></canvas>
+<div id="load" role="status">Işık yolları hesaplanıyor…</div>
+<nav aria-label="Gözlem denetimleri">
+<input id="time" type="range" min="0" max="40" value="0" step=".001" aria-label="Zaman">
+<div id="bar">
+<div class="cluster">
+<button id="play" type="button" title="Oynat veya duraklat (Boşluk)" aria-label="Oynat">
+<svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="17"/><path id="startIcon" d="M15 11.5 25 18 15 24.5Z" fill="#171717"/><path id="pauseIcon" d="M13 12H16.5V24H13Z M20 12H23.5V24H20Z" fill="#171717"/></svg>
+<span id="launch">Yolculuğu başlat</span></button>
+<button id="sound" title="Ses (M)" aria-label="Sesi kapat"><svg viewBox="0 0 24 24"><path d="M3 9H7L12 5V19L7 15H3Z"/><path id="waves" d="M15 8.5Q18.7 12 15 15.5M18 5.5Q24 12 18 18.5"/><path id="cross" d="M16 10L21 15M21 10L16 15"/></svg></button>
+<span class="read"><span id="clock">00:00</span><span id="total">/ 00:40</span></span>
+</div>
+<div class="cluster">
+<label class="instrument"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="10" ry="4.6" transform="rotate(-24 12 12)"/><circle cx="12" cy="12" r="2" fill="currentColor" /></svg>Yörünge<output id="yawValue"></output><input type="range" id="yaw" aria-label="Yörünge açısı" min="-180" max="180" step=".1"></label>
+<label class="instrument"><svg viewBox="0 0 24 24"><path d="M2 19H22M3 19 17 3M14 19A11 11 0 0 0 10.3 10.8"/></svg>Eğim<output id="tiltValue"></output><input type="range" id="tilt" aria-label="Diskin normaline göre eğim" min="1" max="88.7" step=".1"></label>
+<button id="reset" title="Kamera rotasına dön (R)" aria-label="Kamera rotasına dön"><svg viewBox="0 0 24 24"><path d="M4.5 10a7.8 7.8 0 1 1 .9 6M4 4.5V10H9.5"/><circle cx="12" cy="12" r="1.6"/></svg></button>
+<button id="full" title="Tam ekran (F)" aria-label="Tam ekran"><svg viewBox="0 0 24 24"><path d="M3 9V4H8M16 4H21V9M21 15V20H16M8 20H3V15"/></svg></button>
+</div>
+</div>
+</nav>
+<script src="live.js"></script>
+</body></html>

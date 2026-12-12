@@ -1,0 +1,15 @@
+import {smooth} from './route'
+export function lift(mode:number,cabin:boolean,station:number,d:number,hit:number,age:number){
+ if(!mode||station<1070||station>1634)return 0
+ if(mode===1){
+  const pass=smooth(1070,1150,station)*(1-smooth(1583,1631,station))
+  const envelope=smooth(0,.87,hit)*(1-smooth(1.78,3.4,hit))
+  return 3.6*pass*envelope*smooth(8,18,d)*(1-smooth(43,86,d))
+ }
+ // Shared ease-in and ease-out keep the near lanterns in depth order as they rise.
+ const reach=station-d
+ const corridor=smooth(1110,1235,reach)*(1-smooth(1552,1597,reach))
+ const amplitude=cabin?.54:1.45+2.15*smooth(1492,1535,reach)
+ const travel=smooth(.72,2.26,age)*(1-smooth(2.75,4.18,age))*smooth(-.1,.5,hit)
+ return amplitude*corridor*travel*smooth(9,18,d)*(1-.36*smooth(41,70,d))
+}

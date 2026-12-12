@@ -1,0 +1,214 @@
+{
+  "assets/avx/VERSION": {
+    "avenox-motion": "engine/VERSION",
+    "sha256": "dfe7d71b3f428eb73ed853f8fded65e2986896e21d69f45ebf06bb623b450e14"
+  },
+  "assets/avx/avx.js": {
+    "avenox-motion": "engine/avx.js",
+    "sha256": "1d054e52d19b38faab7d700f996b62d315659ffeb94206d37b82e28095879502"
+  },
+  "assets/avx/tokens.css": {
+    "avenox-motion": "engine/tokens.css",
+    "sha256": "b55b9d34c8440e3c2b2e73c4d8f3095a1fc1ed7c7bd1603ca17a2b7ce81cf0d6"
+  },
+  "assets/ortak/VERSION": {
+    "avenox-motion": "dikey/kit/ortak/VERSION",
+    "sha256": "5fc5654da46f8a729f170e89915287f62eaac335af55586cefca48ce1cc2a6a0"
+  },
+  "assets/ortak/dikey.css": {
+    "avenox-motion": "dikey/kit/ortak/dikey.css",
+    "sha256": "83f3ae51d1a2063a6708c991c1fe830f3e6381ce639bd05f278b6c10057f4d3e"
+  },
+  "assets/ortak/dikey.js": {
+    "avenox-motion": "dikey/kit/ortak/dikey.js",
+    "sha256": "367271bce8eb0a98334ab93595e343c0e208b766f892a8d00d2d1be38db78640"
+  },
+  "assets/ortak/fonts/Caveat-VF-latin-ext.woff2": {
+    "avenox-motion": "dikey/kit/ortak/fonts/Caveat-VF-latin-ext.woff2",
+    "sha256": "93b3fdd6ded70837e67eb686a5ed3a896b03d0cd5f7e4be62f07a4efeaebfcfd"
+  },
+  "assets/ortak/fonts/Caveat-VF-latin.woff2": {
+    "avenox-motion": "dikey/kit/ortak/fonts/Caveat-VF-latin.woff2",
+    "sha256": "7a0049db01fdd8fc7af7ef36675862a72a5c76d0cb45ae63c9f5b6f1b769dac7"
+  },
+  "assets/ortak/fonts/Fraunces-Full-VF-latin-ext.woff2": {
+    "avenox-motion": "dikey/kit/ortak/fonts/Fraunces-Full-VF-latin-ext.woff2",
+    "sha256": "30a22f90ff3eec82d26caae50f7a9cbcb2b525132fe76b05fd7f6e2c622765f8"
+  },
+  "assets/ortak/fonts/Fraunces-Full-VF-latin.woff2": {
+    "avenox-motion": "dikey/kit/ortak/fonts/Fraunces-Full-VF-latin.woff2",
+    "sha256": "470b1381118d85393ede622f477f180529d5a919de6535d47276d1e09a93f4e2"
+  },
+  "assets/ortak/fonts/Fraunces-Italic-Full-VF-latin-ext.woff2": {
+    "avenox-motion": "dikey/kit/ortak/fonts/Fraunces-Italic-Full-VF-latin-ext.woff2",
+    "sha256": "63e485df14cd40a13a42a3ce72b65d72efa70c98fc13fe419cfd26587969c75d"
+  },
+  "assets/ortak/fonts/Fraunces-Italic-Full-VF-latin.woff2": {
+    "avenox-motion": "dikey/kit/ortak/fonts/Fraunces-Italic-Full-VF-latin.woff2",
+    "sha256": "b4b2313d9193b5e3563e356bf87faecff559190d6c8b4e4afa55de24cbe29a13"
+  },
+  "assets/ortak/fonts/JetBrainsMono-VF-latin-ext.woff2": {
+    "avenox-motion": "dikey/kit/ortak/fonts/JetBrainsMono-VF-latin-ext.woff2",
+    "sha256": "9c38cb2d0d2d93c1ee6e21fa78db76f13ea7e15e15cc64214c7ca89b6aaa35c4"
+  },
+  "assets/ortak/fonts/JetBrainsMono-VF-latin.woff2": {
+    "avenox-motion": "dikey/kit/ortak/fonts/JetBrainsMono-VF-latin.woff2",
+    "sha256": "2c32b9b3ee358c119e210f6f5195f9bd34894d78a785ff2e95d60e718e400af4"
+  },
+  "assets/ortak/fonts/OFL-Caveat.txt": {
+    "avenox-motion": "dikey/kit/ortak/fonts/OFL-Caveat.txt",
+    "sha256": "1f9d81d094273d82f3898a1ee8b598a717d050ecbf5ff7bede105b704880157b"
+  },
+  "assets/ortak/fonts/OFL-Fraunces.txt": {
+    "avenox-motion": "dikey/kit/ortak/fonts/OFL-Fraunces.txt",
+    "sha256": "bdf4c22802eaf804f998195871c6b8938aac2ac14b2d78a8bd66a6f1eced833b"
+  },
+  "assets/ortak/fonts/OFL-JetBrainsMono.txt": {
+    "avenox-motion": "dikey/kit/ortak/fonts/OFL-JetBrainsMono.txt",
+    "sha256": "b2fe5e8987594e9ffd1d2ca52a2f5d73eb8335243893c5d6254b5ad69269591d"
+  },
+  "assets/ortak/fonts/OFL-SchibstedGrotesk.txt": {
+    "avenox-motion": "dikey/kit/ortak/fonts/OFL-SchibstedGrotesk.txt",
+    "sha256": "3b4f3063b6ac7c1e403e2c4a5e8ef3a58190ff83ed7b15af66511858699139ce"
+  },
+  "assets/ortak/fonts/SchibstedGrotesk-VF-latin-ext.woff2": {
+    "avenox-motion": "dikey/kit/ortak/fonts/SchibstedGrotesk-VF-latin-ext.woff2",
+    "sha256": "f5df746dbc2eccec6d22fdaaa2d253cd6915a30ce9f6ba86138bb6151c7254db"
+  },
+  "assets/ortak/fonts/SchibstedGrotesk-VF-latin.woff2": {
+    "avenox-motion": "dikey/kit/ortak/fonts/SchibstedGrotesk-VF-latin.woff2",
+    "sha256": "e3b56e90510a84ac0ed465b822e112983eaf58e37436bf769681c31f77b1f3a7"
+  },
+  "assets/ortak/fonts.css": {
+    "avenox-motion": "dikey/kit/ortak/fonts.css",
+    "sha256": "a97ae3dbaed0aa096c2c82bbea9cb72db9348e759b9fd307ff9ec8c2096398f7"
+  },
+  "assets/ortak/gsap/CustomEase.min.js": {
+    "avenox-motion": "dikey/kit/ortak/gsap/CustomEase.min.js",
+    "sha256": "466e426a5c60c21c94b15a30a3dffacac9bb39ce8f4e07d071d7d4bb1be43390"
+  },
+  "assets/ortak/gsap/CustomWiggle.min.js": {
+    "avenox-motion": "dikey/kit/ortak/gsap/CustomWiggle.min.js",
+    "sha256": "606fa03b6e37dbf4d12c3237a1967c3ed9a016bbd1ac600bbe6621673c7935d6"
+  },
+  "assets/ortak/gsap/DrawSVGPlugin.min.js": {
+    "avenox-motion": "dikey/kit/ortak/gsap/DrawSVGPlugin.min.js",
+    "sha256": "beb19529f54c1212f1f5117d027be01afda2f363a4926d32aa979bc11140edc1"
+  },
+  "assets/ortak/gsap/Flip.min.js": {
+    "avenox-motion": "dikey/kit/ortak/gsap/Flip.min.js",
+    "sha256": "cbe3ca726350f8d230da38a14ce2384e7772e05a45cee6144dd7fe6dde868c2f"
+  },
+  "assets/ortak/gsap/LICENSE.md": {
+    "avenox-motion": "dikey/kit/ortak/gsap/LICENSE.md",
+    "sha256": "198406e52d306b9bad7891ae0c3f934ed408801657b545efa8f6ee1e25385640"
+  },
+  "assets/ortak/gsap/MorphSVGPlugin.min.js": {
+    "avenox-motion": "dikey/kit/ortak/gsap/MorphSVGPlugin.min.js",
+    "sha256": "19c891a412240d8521b13330813d9b551ea5b0f707907c365ffecaf1dfa0f5cf"
+  },
+  "assets/ortak/gsap/MotionPathPlugin.min.js": {
+    "avenox-motion": "dikey/kit/ortak/gsap/MotionPathPlugin.min.js",
+    "sha256": "ace44a07c6c179f5347d9b46a152d468e4c9f272ee0d68bf0354e00d60000693"
+  },
+  "assets/ortak/gsap/SplitText.min.js": {
+    "avenox-motion": "dikey/kit/ortak/gsap/SplitText.min.js",
+    "sha256": "419f7027a5f086a12cb7988736d8fdd3a6ed2200229661de25b6628ca7ced344"
+  },
+  "assets/ortak/gsap/gsap.min.js": {
+    "avenox-motion": "dikey/kit/ortak/gsap/gsap.min.js",
+    "sha256": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb"
+  },
+  "assets/ortak/logo/youtube-symbol-colour-on-light.png": {
+    "avenox-motion": "dikey/kit/ortak/logo/youtube-symbol-colour-on-light.png",
+    "sha256": "1027b1b0517727adb9697155a270744381c3ce9b047b1c8bd8a9389dc7d07a83"
+  },
+  "assets/ortak/logo/youtube-symbol-white.png": {
+    "avenox-motion": "dikey/kit/ortak/logo/youtube-symbol-white.png",
+    "sha256": "fb0593aaafa8ee8e01e1f5782b3b45b584ec82eaaae5982781572cec0c828f3c"
+  },
+  "assets/ortak/textures/grain-512.png": {
+    "avenox-motion": "dikey/kit/ortak/textures/grain-512.png",
+    "sha256": "6cf6cd7ee7b6d411ead602b179b1f0e08eed4b8501c8c7637e03e5eb6ec4519f"
+  },
+  "assets/ortak/textures/paper-kraft-dikey.jpg": {
+    "avenox-motion": "dikey/kit/ortak/textures/paper-kraft-dikey.jpg",
+    "sha256": "b68151f4c6872185d5373a18114effaa5b3b8fd8acb8a8c5049bb76ff25e6e57"
+  },
+  "assets/ortak/textures/paper-kraft.jpg": {
+    "avenox-motion": "dikey/kit/ortak/textures/paper-kraft.jpg",
+    "sha256": "d248133455a61e291559c443e6992c1c64badc968bb7487276bc40de24d1e598"
+  },
+  "assets/ortak/textures/stamp-wear-1.png": {
+    "avenox-motion": "dikey/kit/ortak/textures/stamp-wear-1.png",
+    "sha256": "559a6f21da3fb20a45f7f25ec990d9d7168530653a238618736d84fd7093f9d3"
+  },
+  "assets/ortak/textures/stamp-wear-2.png": {
+    "avenox-motion": "dikey/kit/ortak/textures/stamp-wear-2.png",
+    "sha256": "11a98e21e0e9d35716e1ea777f12115740e13b0d3e43fbed1c94acf56b80a57d"
+  },
+  "assets/ortak/textures/stamp-wear-3.png": {
+    "avenox-motion": "dikey/kit/ortak/textures/stamp-wear-3.png",
+    "sha256": "d000cf62c0c5308a5c35bbaec60dab897aa99c48d60b950ebd7fba058ceb74b0"
+  },
+  "assets/ortak/textures/stamp-wear-4.png": {
+    "avenox-motion": "dikey/kit/ortak/textures/stamp-wear-4.png",
+    "sha256": "691bc19924abc77a4bf24e7a9ee04f3dc7a8a1f791e3b1a514fd8ee19082956e"
+  },
+  "assets/ortak/tokens.css": {
+    "avenox-motion": "dikey/kit/ortak/tokens.css",
+    "sha256": "50e74e332b16881cd019f85563e0a57a8a612b0e5bd9d29c9c10b721c16b3cb0"
+  },
+  "assets/sahneler/iris-gecis/sahne.css": {
+    "avenox-motion": "dikey/sahneler/iris-gecis/sahne.css",
+    "sha256": "1d0690ed4dedde7418425e1ef76a67630d8d3d81c1722abdf72507abbaf11fe9"
+  },
+  "assets/sahneler/iris-gecis/sahne.js": {
+    "avenox-motion": "dikey/sahneler/iris-gecis/sahne.js",
+    "sha256": "ce001974705cd600e3fb96b4e8f1597b09946c74b242bd5b0862e97cb98d148b"
+  },
+  "assets/sahneler/kelime-vurusu/Anton-400.woff": {
+    "avenox-motion": "dikey/sahneler/kelime-vurusu/fonts/Anton-400.woff",
+    "sha256": "791375bdbed00de4a3aad4811291220ead0e1405d6f8b5bdbf109798c8359ac5"
+  },
+  "assets/sahneler/kelime-vurusu/fonts/Anton-400.woff": {
+    "avenox-motion": "dikey/sahneler/kelime-vurusu/fonts/Anton-400.woff",
+    "sha256": "791375bdbed00de4a3aad4811291220ead0e1405d6f8b5bdbf109798c8359ac5"
+  },
+  "assets/sahneler/kelime-vurusu/fonts/Anton-OFL.txt": {
+    "avenox-motion": "dikey/sahneler/kelime-vurusu/fonts/Anton-OFL.txt",
+    "sha256": "ee67e6ee22790b7929f1a3769ca2801d565c64b5a9096942c1adf5596de9c9e4"
+  },
+  "assets/sahneler/kelime-vurusu/sahne.css": {
+    "avenox-motion": "dikey/sahneler/kelime-vurusu/sahne.css",
+    "sha256": "262ab059e4b80ff58697a89f59681f0ac227fe2c61d45ea4128897605a982965"
+  },
+  "assets/sahneler/kelime-vurusu/sahne.js": {
+    "avenox-motion": "dikey/sahneler/kelime-vurusu/sahne.js",
+    "sha256": "c0857bb65234c967efdbff75e9e0b62b9f116d3b7d023a095b7127f3c9df2b7e"
+  },
+  "assets/sahneler/kurgu-seridi/sahne.css": {
+    "avenox-motion": "dikey/sahneler/kurgu-seridi/sahne.css",
+    "sha256": "8af2c6f18a4ef650d79d49dc55f633cfe557eae7410c94e497e7201221c41bf3"
+  },
+  "assets/sahneler/kurgu-seridi/sahne.js": {
+    "avenox-motion": "dikey/sahneler/kurgu-seridi/sahne.js",
+    "sha256": "5a9d8518592d1ea29be5bb9bad225204743c4b0335c0e8fe066819839e25188f"
+  },
+  "assets/sahneler/sx.css": {
+    "avenox-motion": "dikey/sahneler/sx.css",
+    "sha256": "c4e7f481b65ff34738820f404a33ffcfb2983c2a5bdd99635d0a06895e66037a"
+  },
+  "assets/sahneler/sx.js": {
+    "avenox-motion": "dikey/sahneler/sx.js",
+    "sha256": "d4255617635758afc9205c402964e3983c6414fbbd445a79cc3ea53f7b506973"
+  },
+  "assets/logo/claude.svg": {
+    "avenox-motion": "logos/anthropic/anthropic-claude-symbol-colour.svg",
+    "sha256": "6d53db4be375e899c937c26cf16684a80d6e869b1928d72b37748bef2560e219"
+  },
+  "assets/logo/gemini.png": {
+    "avenox-motion": "logos/google/google-gemini-symbol-colour.png",
+    "sha256": "86d5b2880849068ad5344132790c3496a6bb31838d93cd13ff2a26b7d11b3923"
+  }
+}
